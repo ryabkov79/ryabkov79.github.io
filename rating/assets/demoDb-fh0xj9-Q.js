@@ -1,1 +1,0 @@
-import{r as e}from"./vendor-data-OLZnUyjY.js";var t=new class extends e{checklists;constructor(){super(`contractor_checklist_demo_db`),this.version(1).stores({checklists:`&id, clientId, submittedAt`}),this.version(2).stores({checklists:`&id, clientId, planUid, submittedAt`}).upgrade(async e=>{await e.table(`checklists`).clear()})}};export{t};

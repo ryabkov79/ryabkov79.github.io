@@ -1,0 +1,1 @@
+import{t as e}from"./db-DAYNrWft.js";import{demoDb as t}from"./demoDb-xumtr-9r.js";var n=async()=>{await Promise.all([e.delete(),t.delete()]),window.location.reload()};export{n as resetDemoData};
